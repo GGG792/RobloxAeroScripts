@@ -338,7 +338,7 @@ modules["PNGLib\\Modules\\Deflate.lua"] = function()
 [2]GZIP文件格式规范4.3版
  http://tools.ietf.org/html/rfc1952 
 [3]http://en.wikipedia.org/wiki/DEFLATE 
-[4]Pyflate，作者Paul Sladen
+[4]Pyflate，作者神不如平
  http://www.paul.sladen.org/projects/pyflate/ 
 [5]compress::zlib::perl-部分纯Perl实现
 压缩::zlib

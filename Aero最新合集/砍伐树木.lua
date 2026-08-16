@@ -195,7 +195,7 @@ Tabs.Tab:Button({
     Callback = function() 
     local WindUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/454244513/WindUIFix/refs/heads/main/main.lua"))()
 local Window = WindUI:CreateWindow({
-    Title = "<font color='#FF0000'>Xcellent Efficiency </font>Hub",
+    Title = "<font color='#FF0000'>神不如平 </font>Hub",
     Author = "神不如平",
     Folder = "CloudHub",
     Size = UDim2.fromOffset(200, 395),
@@ -213,7 +213,7 @@ local Window = WindUI:CreateWindow({
 })
 
 Window:EditOpenButton({
-    Title = "<font color='#FF0000'>Xcellent Efficiency </font>Hub",
+    Title = "<font color='#FF0000'>神不如平 </font>Hub",
     --Icon = "https://raw.githubusercontent.com/tnine-n9/tnine/refs/heads/main/retouch_2026021013490471.png",
      --Icon = "https://chaton-images.s3.us-east-2.amazonaws.com/TDuh6pLcLaL5Njc9edXjuNvt9uxhglfns6fEqhsldY0SDHl4oLdsFqqbzKfNG2Mf_2048x2048x1346681.png",
      --Icon = "https://chaton-images.s3.us-east-2.amazonaws.com/LCiFpQ6Bn67qSpdmB6FvtIaU4gTFxeie4wilvPeUbhCBbRbZiepiyYYNEdXvJh7C_2048x2048x1381825.png",
