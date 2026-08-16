@@ -434,30 +434,7 @@ if rainbowStroke then
 end
 
 local Lighting = game:GetService("Lighting")
-local TweenServiceBlur = game:GetService("TweenService")
 
-local blur = Lighting:FindFirstChildOfClass("BlurEffect")
-if not blur then
-    blur = Instance.new("BlurEffect")
-    blur.Size = 0
-    blur.Parent = Lighting
-end
-
-task.spawn(function()
-    local wasOpen = false
-    while true do
-        task.wait(0.1)
-        local mainFrame = Window.UIElements and Window.UIElements.Main
-        local isOpen = mainFrame and mainFrame.Visible or false
-        
-        if isOpen ~= wasOpen then
-            wasOpen = isOpen
-            TweenServiceBlur:Create(blur, TweenInfo.new(0.3), {
-                Size = isOpen and 20 or 0
-            }):Play()
-        end
-    end
-end)
 
 local BaseTab = Window:Tab({ Title = "基础", Icon = "settings" })
 Window:SelectTab(1)

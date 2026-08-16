@@ -12,10 +12,6 @@ local parryCount = 0
 local roundCount = 0
 local AutoParryEnabled = true
 local AntiAfkEnabled = true
-local Blur = Instance.new("BlurEffect")
-Blur.Size = 20
-Blur.Name = "VicoMenuBlur"
-Blur.Parent = Lighting
 
 if CoreGui:FindFirstChild("VicoImmersiveUI") then
     CoreGui.VicoImmersiveUI:Destroy()

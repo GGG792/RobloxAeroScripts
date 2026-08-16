@@ -267,21 +267,6 @@ RunService.Heartbeat:Connect(function()
     end
 end)
 
--- UI 打开时的模糊效果
-local blur = Lighting:FindFirstChildOfClass("BlurEffect") or Instance.new("BlurEffect", Lighting)
-task.spawn(function()
-    local wasOpen = false
-    while true do
-        task.wait(0.1)
-        local mainFrame = Window.UIElements and Window.UIElements.Main
-        local isOpen = mainFrame and mainFrame.Visible or false
-        if isOpen ~= wasOpen then
-            wasOpen = isOpen
-            TweenService:Create(blur, TweenInfo.new(0.3), {Size = isOpen and 20 or 0}):Play()
-        end
-    end
-end)
-
 -- 创建彩虹边框
 local function createRainbowBorder(window)
     local mainFrame = window.UIElements.Main

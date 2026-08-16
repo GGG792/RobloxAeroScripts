@@ -139,30 +139,7 @@ if rainbowStroke then
 end
 
 local Lighting = game:GetService("Lighting")
-local TweenServiceBlur = game:GetService("TweenService")
 
-local blur = Lighting:FindFirstChildOfClass("BlurEffect")
-if not blur then
-    blur = Instance.new("BlurEffect")
-    blur.Size = 0
-    blur.Parent = Lighting
-end
-
-task.spawn(function()
-    local wasOpen = false
-    while true do
-        task.wait(0.1)
-        local mainFrame = Window.UIElements and Window.UIElements.Main
-        local isOpen = mainFrame and mainFrame.Visible or false
-        
-        if isOpen ~= wasOpen then
-            wasOpen = isOpen
-            TweenServiceBlur:Create(blur, TweenInfo.new(0.3), {
-                Size = isOpen and 20 or 0
-            }):Play()
-        end
-    end
-end)
 local borderEnabled = true
 local animationSpeed = 3
 local currentColorScheme = "PurpleBlue"
@@ -186,21 +163,8 @@ end
 table.sort(colorSchemeNames)
 
 local function ensureBlurElement()
-    local mainFrame = Window.UIElements and Window.UIElements.Main
-    if not mainFrame then return end
-    local blur = mainFrame:FindFirstChild("Blur")
-    if not blur then
-        blur = Instance.new("ImageLabel")
-        blur.Name = "Blur"
-        blur.Size = UDim2.new(1, 0, 1, 0)
-        blur.Position = UDim2.new(0, 0, 0, 0)
-        blur.BackgroundTransparency = 1
-        blur.Image = "rbxasset://textures/ui/GuiImagePlaceholder.png"
-        blur.ImageTransparency = 0.2
-        blur.ZIndex = 0
-        blur.Parent = mainFrame
-    end
-    return blur
+    -- 背景模糊效果已移除
+    return nil
 end
 
 local function getColorForScheme(scheme, time)
